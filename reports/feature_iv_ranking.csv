@@ -1,0 +1,5 @@
+feature,type,iv,strength,n_bins
+grade,categorical,0.5327010912276275,strong,7
+int_rate,continuous-binned,0.5041553942376016,strong,5
+inq_last_6mths,continuous-binned,0.11437709665181062,medium,5
+dti,continuous-binned,0.060488773919774655,weak,5
